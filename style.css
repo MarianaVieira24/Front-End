@@ -1,0 +1,15 @@
+function mudaraCor(id) {
+    let card = document.getElementById(id);
+
+    if (id == "card1") {
+        card.style.backgroundColor = "lightblue";
+    }
+
+    if (id == "card2") {
+        card.style.backgroundColor = "lightgreen";
+    }
+
+    if (id == "card3") {
+        card.style.backgroundColor = "lightpink";
+    }
+}
